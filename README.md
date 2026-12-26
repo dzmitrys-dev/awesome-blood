@@ -218,6 +218,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 
 ## Community Libraries
 
+- [Kardio](https://github.com/dzmitrys-dev/kardio) **(WIP)** - Work-in-progress full-stack web framework for Blood built around explicit `needs`/`fails` effects, migrations, queues and an agent-friendly JSON CLI.
 - [linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) **(WIP)** - Work-in-progress LINQ-style query library for Blood.
 
 ### Libraries: Data, storage and search

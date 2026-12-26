@@ -279,6 +279,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework for Blood: write an API once and get the server, OpenAPI, MCP server and tools, auth stack, CLI and typed clients in 15 languages.
 - [Inboxjot for Blood](https://github.com/inboxjot/inboxjot-blood) - Experimental SDK for the Inboxjot email API: send mail, manage contacts and campaigns, read inboxes and verify webhooks.
+- [Kardio](https://github.com/dzmitrys-dev/kardio) **(WIP)** - Work-in-progress full-stack web framework for Blood built around explicit `needs`/`fails` effects, migrations, queues and an agent-friendly JSON CLI.
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK with chat, streaming, embeddings, images, audio, video, files and batches.
 - [PostShiba for Blood](https://github.com/postshiba/postshiba-blood) - Experimental client for the PostShiba email API, with stubs for testing sends offline.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library covering every method and type, with long polling, webhooks, file uploads and offline testing.

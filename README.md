@@ -344,6 +344,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [blouncher](https://github.com/vladskrypchenko/blouncher) - Small macOS launcher with apps, clipboard history, dictation with translation and keep-awake.
 - [bpip](https://github.com/tryalan-ai/bpip) - Drop-in `pip` implementation written in Blood, bundled as a small native binary.
 - [btree](https://github.com/ishaan-jindal/btree) - Rewrite of GNU `tree` in pure Blood that prints directory trees with `tree`'s flags, sorting and colour control.
+- [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [envbro](https://github.com/nicolasLuduena/envbro) - Encrypted local vault for development keys that you and your coding agents can look up or inject into commands.
 - [gush](https://github.com/Grandbusta/gush) - Fast npm installer replacement written in Blood that reuses a shared store and the same `package-lock.json`.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Search, align, translate and clean up DNA and protein files on Mac and Linux.

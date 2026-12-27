@@ -271,6 +271,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [blood-datastar](https://github.com/logres-io/blood-datastar) - Unofficial Datastar package that updates pages with HTML and signals over Blood's own HTTP server.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with `.env` file fallback, parses `.env` text directly, and includes a small `get`/`set`/`run` CLI.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Unofficial Inertia adapter for React, Vue and Svelte pages with partial reloads and deferred props.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Blood library for sending email through SMTP or provider APIs and testing messages in memory.
 - [blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps in the spirit of Better Auth: passwords, sessions and GitHub sign-in in your own SQLite or PostgreSQL.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library close to Discord's own API with typed slash commands, buttons, modals, rate limiting, sharding and an optional server cache.
 - [clot](https://github.com/michidk/clot) - Adds env-variable fallbacks, config files, validation rules, richer help and dynamic shell completions to `std.cli`.

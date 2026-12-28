@@ -457,6 +457,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 
 - [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files with actionlint-compatible messages, written in Blood.
 - [blood-apidiff](https://github.com/yuseferi/blood-apidiff) - Compares two versions of a Blood package and reports API changes that break users.
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generates Blood bindings from C headers and checks hand-written bindings against the C declarations.
 - [blood-compat](https://github.com/yuseferi/blood-compat) - Type-checks community projects with several Blood releases and compares the results to show what a new release broke.
 - [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Finds common mistakes in Dockerfiles using hadolint rule codes, written in Blood.
 - [blood-load](https://github.com/yuseferi/blood-load) - Load-tests an HTTP server and reports requests per second, latency percentiles and errors, written in Blood.

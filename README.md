@@ -441,6 +441,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [Anomaly Homebrew tap](https://github.com/anomalyco/homebrew-tap) - Homebrew formulae for each Blood tool, plus `blood-tools` to install all five at once.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for the Blood language.
 - [bloodbank](https://github.com/consolelabs/bloodbank) - A directory of packages for Blood, each one installed and type-checked.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, and CI release validation (MIT).
 - [HOL Blood registry](https://hol.org/blood-lang?kind=package) - Browse Blood packages, CLI apps, guides, examples and editor support with nightly source scans and trust scores.
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) - Free subdomain for the docs of a Blood package.
 

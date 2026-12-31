@@ -381,6 +381,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood, with no Swift, Java, Kotlin or JavaScript files.
 - [crypt](https://github.com/anomalyco/crypt) - Anomaly's local-first email client for desktop and browser, with an MCP server.
 - [Daybook](https://github.com/OneNoted/blood-daybook) - Local calendar planner combining iCalendar schedules and finding meeting times across time zones.
+- [Drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.
 - [Folio](https://github.com/OneNoted/blood-folio) - Offline spreadsheet with a browser editor and command line that exchanges live formulas with XLSX and ODS.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood with no Chromium, WebKit or Gecko; Linux first.
 - [homelab-services-blood](https://github.com/turdutra/homelab-services-blood) - Three small homelab services ported from Python: a CalDAV bridge, a Homarr update manager and Immich album sync.

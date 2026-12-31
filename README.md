@@ -230,6 +230,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [blood-geoio](https://github.com/adonm/blood-geoio) - Geospatial format I/O for GeoJSON, FlatGeobuf, GeoPackage, Shapefile, KML/GPX, GeoTIFF/COG and GeoParquet metadata.
 - [blood-gltf](https://github.com/yusakman/blood-gltf) - Pure-Blood glTF 2.0 and GLB reader that parses documents, binary chunks and accessors into a renderable vertex stream.
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) - SIMD and SQ8 vector similarity kernels with a flat-arena HNSW index, zero-allocation search and Zstd persistence.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver for parameterized queries, stored procedures and bulk copy over TDS 8.0.
 - [blood-pmtiles](https://github.com/adonm/blood-pmtiles) - PMTiles v3 and MBTiles cloud-native map tile archive reader and writer.
 - [blood-quack-wire](https://github.com/adonm/blood-quack-wire) - Pure-Blood DuckDB Quack v3 binary wire protocol codec with zero dependencies.
 - [blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus with elections, snapshots and a crash-safe file store; the core performs no I/O.

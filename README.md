@@ -284,6 +284,7 @@ All packages ship with the Blood repository and are installed with `blood pkg ad
 - [PostShiba for Blood](https://github.com/postshiba/postshiba-blood) - Experimental client for the PostShiba email API, with stubs for testing sends offline.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library covering every method and type, with long polling, webhooks, file uploads and offline testing.
 - [temporal-blood](https://github.com/jmeyers35/temporal-blood) - Experimental Temporal SDK: write workflows in Blood and connect directly over gRPC.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Nonblocking TCP event loop with per-socket deadlines, bounded parallel jobs and optional signal handling.
 - [vitals](https://github.com/cabrinha/vitals) - Full-spectrum OpenTelemetry traces, metrics and logs for Blood over OTLP/HTTP (Protobuf and JSON).
 
 ### Libraries: UI, graphics and media
